@@ -1,0 +1,86 @@
+# Merge Report
+
+New file saved at:
+
+`verbatim_sources/paper_rules.md`
+
+Source files used:
+
+1. `verbatim_sources/Codex_Paper_Editing_Rules_APA7_v1.md`
+2. `verbatim_sources/manuscript_style_rules.md`
+
+Original source files were not modified.
+
+## Duplicate content removed
+
+The two source files repeated several ideas. These were merged into single Core Rule sections rather than copied twice:
+
+* Do not change scientific meaning, numerical results, p values, model metrics, figure/table numbers, or references without explicit authorization.
+* Use Times New Roman and black text as default manuscript formatting.
+* Avoid colored text, decorative formatting, WordArt, text boxes, arbitrary bolding, and repeated blank lines.
+* Use en dash for ranges, true minus sign for negative values, multiplication sign for products, and correct superscripts/subscripts.
+* Use Word equation editor or reliable editable equation objects for final formulas.
+* Check figures, tables, captions, references, placeholders, units, and PDF preview before submission.
+* Produce clean, tracked, proof/PDF, gate, and log outputs.
+
+## Conflicts resolved
+
+The old APA7 rules treated APA 7 and 10.5 pt body font as strong defaults. The manuscript style rules treated 12 pt body font and a regional soil carbon–nitrogen synthesis structure as manuscript-wide requirements.
+
+These conflicts were resolved as follows:
+
+* APA 7 is now a default reference style only when the target journal does not specify another style.
+* Body font size is no longer hard-coded in Core Rules. Core Rules specify Times New Roman 10.5–12 pt by default, with the exact size controlled by the journal or Project Profile.
+* Page order is no longer hard-coded in Core Rules. Core Rules list common manuscript components and state that order is controlled by the journal or Project Profile.
+* Domain-specific soil carbon–nitrogen stock rules are no longer permanent Core Rules. They were moved into the Example Project Profile.
+* Introduction length, Discussion subsection length, and Conclusion length are general guidance in Core Rules but specific numbers are placed in the Example Project Profile.
+* The old long-file-name approach was replaced by short version-folder outputs: `v01/clean.docx`, `track.docx`, `proof.pdf`, `gate.txt`, and `log.txt`.
+
+## Content placed into Core Rules
+
+The following content was kept as long-term general guidance:
+
+* Priority order for user instructions, journal guides, Project Profile, Core Rules, and general academic habits.
+* Core Rules vs Project Profile separation.
+* Scientific content protection.
+* Authority Boundary: formatting revision, language polishing, logical restructuring, and scientific revision.
+* General manuscript formatting defaults.
+* General document structure principles.
+* Writing quality rules for Abstract, Introduction, Methods, Results, Discussion, and Conclusion.
+* Terminology guardrails for concentration, content, density, stock, pool, storage, sequestration, rate, flux, driver, control, effect, and cause.
+* Units, symbols, superscripts, subscripts, and formula rules.
+* Figure and table safety rules.
+* Reference and citation rules with APA 7 as default only.
+* Word formatting safety rules.
+* Revision workflow.
+* Final Gate Report requirements.
+* Short file naming and version-folder rules.
+
+## Content moved into Project Profile example
+
+The following project-specific content from `manuscript_style_rules.md` was moved into:
+
+`Example Project Profile: Regional Soil Carbon–Nitrogen Stock Synthesis`
+
+These are now examples only, not permanent rules:
+
+* Regional soil carbon–nitrogen stock narrative.
+* Domain stock-ratio terminology (`Cstock:Nstock`).
+* Illustrative stock-ratio equations.
+* Title page → Abstract and Keywords → Abbreviations → Main text order.
+* Letter paper and specific margins.
+* 12 pt body font.
+* 10.5 pt captions.
+* 9 pt tables.
+* Abstract ≤250 words.
+* Introduction approximately 1000–1200 words and about five paragraphs.
+* Discussion subsection paragraph limits.
+* Conclusion approximately 200 words.
+
+## Remaining issues needing user confirmation
+
+* Confirm whether `paper_rules.md` should replace both old files operationally, or whether the old files should remain as historical references.
+* Confirm whether APA 7 should remain the default reference style in Core Rules, or whether the default should be “journal style only, no default.”
+* Confirm whether the Project Profile example should be kept in the same `paper_rules.md` file or split into a separate project-specific file in the future.
+* Confirm whether Codex should always create version folders (`v01`, `v02`) for manuscript work, even for very small one-paragraph edits.
+

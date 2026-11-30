@@ -1,0 +1,67 @@
+{
+  "edition": "open-source-sanitized-v1.3",
+  "source_dir": "verbatim_sources",
+  "file_count": 10,
+  "files": [
+    {
+      "relpath": "Codex_Paper_Editing_Rules_APA7_v1.md",
+      "bytes": 24829,
+      "lines": 798,
+      "sha256": "cddd262052b016ea2148142ab2263d01956dcf0fb643343b45f7bff32a237f1b"
+    },
+    {
+      "relpath": "evidence-rich-response-to-reviewers/agents/openai.yaml",
+      "bytes": 304,
+      "lines": 4,
+      "sha256": "59869a3434f4564cd7903ec4525af48d2422f2dae83702ff2d57b8d17942c445"
+    },
+    {
+      "relpath": "evidence-rich-response-to-reviewers/references/word-production-and-qa.md",
+      "bytes": 9289,
+      "lines": 222,
+      "sha256": "b0fb381c8785aa68a785e9ab0c9c7c6b5da8976cf3e2742dd0ca6e44fefe0a12"
+    },
+    {
+      "relpath": "evidence-rich-response-to-reviewers/references/writing-standard.md",
+      "bytes": 7908,
+      "lines": 185,
+      "sha256": "22e6dac72bdb65f980c7d79797679442e808adc9ba348ca33e1c0d1fa7a8c972"
+    },
+    {
+      "relpath": "evidence-rich-response-to-reviewers/SKILL.md",
+      "bytes": 10119,
+      "lines": 140,
+      "sha256": "991e4ec584f2912d1b188f340e840aceb30c7f28012c2bd09bf8f453fa582ad6"
+    },
+    {
+      "relpath": "manuscript_style_rules.md",
+      "bytes": 20816,
+      "lines": 438,
+      "sha256": "ea20b7805358c242f3808170a6d48266038c2a801c3e4cb23bbb201dbc695ae8"
+    },
+    {
+      "relpath": "merge.txt",
+      "bytes": 4716,
+      "lines": 86,
+      "sha256": "6e82fcee520bbb522639d101b31a8944c04d67b5cb3f9a3efa1b47991a66d6c3"
+    },
+    {
+      "relpath": "paper_rules.md",
+      "bytes": 28201,
+      "lines": 625,
+      "sha256": "7a3cfcf789a9a0ce027e82c2a2dc9da5bd78f5e4d0a4e8672cd930accd21565d"
+    },
+    {
+      "relpath": "个人学术写作规则-完整版.md",
+      "bytes": 15256,
+      "lines": 261,
+      "sha256": "3a1aa54985c7bf955eadbd54fc0333057e4356c78c392750ae5adffbc471f954"
+    },
+    {
+      "relpath": "去AI味写作规则.md",
+      "bytes": 4043,
+      "lines": 95,
+      "sha256": "6f0367ccc1ccd2cdc2c92ada90f6e36b4280a902d72e62fbf7032093d242543c"
+    }
+  ]
+}

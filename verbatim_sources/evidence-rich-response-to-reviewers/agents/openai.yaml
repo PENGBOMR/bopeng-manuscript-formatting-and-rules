@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence-Rich Reviewer Response"
+  short_description: "Draft evidence-rich journal reviewer responses"
+  default_prompt: "Use $evidence-rich-response-to-reviewers to produce a rigorous, evidence-rich Response to Reviewers from the final manuscript and reviewer comments."

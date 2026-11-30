@@ -1,0 +1,4 @@
+interface:
+  display_name: "BoPeng Full Paper Rules & Hard Formatting"
+  short_description: "Verbatim packaging of all 7 original paper formatting, writing, anti-AI, and reviewer-response rules"
+  default_prompt: "Use $bopeng-manuscript-formatting-and-rules to strictly apply the verbatim manuscript hard-formatting rules, personal academic writing rules, anti-AI checklists, or evidence-rich Word reviewer response workflow."
