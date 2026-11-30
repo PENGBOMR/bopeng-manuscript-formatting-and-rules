@@ -11,9 +11,9 @@
     },
     {
       "relpath": "evidence-rich-response-to-reviewers/agents/openai.yaml",
-      "bytes": 304,
+      "bytes": 300,
       "lines": 4,
-      "sha256": "59869a3434f4564cd7903ec4525af48d2422f2dae83702ff2d57b8d17942c445"
+      "sha256": "e169207c66e0c04b78a37f4b70174a992baeb5b660bf43ea55005c06a0aa559c"
     },
     {
       "relpath": "evidence-rich-response-to-reviewers/references/word-production-and-qa.md",
