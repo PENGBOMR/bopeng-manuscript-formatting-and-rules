@@ -2,16 +2,19 @@
 name: bopeng-manuscript-formatting-and-rules
 description: >-
   Complete manuscript architecture, Word hard-formatting, scientific editing,
-  academic writing, anti-AI prose, and evidence-rich reviewer response skill.
-  Enforces 6,500–7,500-word IMRaD + independent Conclusions structure (plus Nature
-  IRD-M end-Methods branch), concise Results (1 paragraph default, zero code/acronym/number
-  overload), non-uniform Discussion paragraph rhythm, strict Word formatting (Times New
-  Roman 12 pt / 18 pt or 10.5 pt / 1.5x presets, Heading 1 & Heading 2 bold/spacing/alignment,
-  figure & table captions, clean three-line tables with 1 pt / 0.75 pt borders and no vertical
-  lines, editable OMML equations with non-collapsed where clauses, exact units/superscripts/dashes,
-  APA 7 / GB/T 7714 references, real page breaks, and versioned v01/ outputs), quantified
-  academic writing floors, non-academic/PPT anti-AI rules, and evidence-rich line-verified
-  Word Responses to Reviewers.
+  academic writing, and anti-AI prose skill. Enforces 6,500–7,500-word IMRaD +
+  independent Conclusions structure (plus Nature IRD-M end-Methods branch),
+  concise Results (1 paragraph default, zero code/acronym/number overload),
+  non-uniform Discussion paragraph rhythm, strict Word formatting (Times New
+  Roman 12 pt / 18 pt or 10.5 pt / 1.5x presets, Heading 1 & Heading 2
+  bold/spacing/alignment, figure & table captions, clean three-line tables with
+  1 pt / 0.75 pt borders and no vertical lines, editable OMML equations with
+  non-collapsed where clauses, exact units/superscripts/dashes, APA 7 / GB/T 7714
+  references, real page breaks, and versioned v01/ outputs), quantified academic
+  writing floors, and non-academic/PPT anti-AI rules. Standalone journal Cover
+  Letters and blue-black Word Responses to Reviewers are delegated to
+  bopeng-coverletter-and-response (while the original response archive remains
+  preserved intact inside verbatim_sources/).
 ---
 
 # BoPeng Full Manuscript Formatting, Writing & Reviewer-Response Skill (Open-Source Edition v1.3)
@@ -21,8 +24,8 @@ description: >-
 ## 铁律 0：零删减与强制原文加载
 
 1. **禁止私自删减或软化原规则**：`verbatim_sources/` 下的全部 10 个文件是本技能的**唯一权威原文**。本 `SKILL.md` 只负责总控路由、冲突透明标注与硬格式索引，**不得替代原文**。执行具体任务前，必须按下方路由表完整读取对应的原文文件。
-2. **禁止静默降级硬约束**：原文件中标明为硬要求、量化下限、必检项或禁令的条款（字体、字号、行距、一二级标题段距、图注表题、三线表、APA 7、前言段数与字数下限、`1) 2) 3)` 编号、讨论小节结构、去 AI 味自检清单、审稿回复信 Level A/B/C 密度与行号审计），除非用户当次指令或目标期刊官方指南明确覆盖，否则严禁以“简洁”“灵活”为名私自缩水或跳过。
-3. **不与纯语言润色技能冲突**：本技能包含**主动统一 Word 排版（FORMAT）**、**按个人母版起草写作**以及**证据型 Word 返修信制作**。若用户当次明确要求对已有 `.docx` 只做“不动原稿版式与文献域的纯 Editage 词级润色”，请遵守原稿零改动要求或切换至 `scientific-editage-style`（V4.1），不要擅自重排原稿。
+2. **禁止静默降级硬约束**：原文件中标明为硬要求、量化下限、必检项或禁令的条款（字体、字号、行距、一二级标题段距、图注表题、三线表、APA 7、前言段数与字数下限、`1) 2) 3)` 编号、讨论小节结构、去 AI 味自检清单，以及在本技能内直接套用 `evidence-rich-response-to-reviewers` 时的 Level A/B/C 密度与行号审计），除非用户当次指令、目标期刊官方指南或下方明确授权的专职技能交接规则覆盖，否则严禁以“简洁”“灵活”为名私自缩水或跳过。
+3. **与专职润色及返修信技能的分工**：本技能负责**主动统一论文 Word 排版（FORMAT）**与**按个人母版起草正文**。若用户当次明确要求对已有 `.docx` 只做“不动原稿版式与文献域的纯 Editage 词级润色”，请切换至 `scientific-editage-style`；若用户制作独立的初投信、返修信或蓝黑 Word 审稿回复信，**明确授权转交专职技能 `bopeng-coverletter-and-response`**（该技能默认采用防注水的自适应深度：A 级 6–12 句 + 1–5+ 引文块、B 级 4–8 句 + 1–2 引文块、C 级 2–4 句 + 1 句引文；仅当用户明确要求最高归档密度时，再启用本档案的严格档下限 A 8–15 句 + ≥5 块、B 6–10 句 + ≥3 块、C 3–6 句 + 1 块）。
 
 ---
 
@@ -38,7 +41,7 @@ description: >-
 | **3. APA 7 参考文献体例 + 10.5 pt 五号 / 1.5 倍行距排版与精细 Word 核查** | [Codex_Paper_Editing_Rules_APA7_v1.md](./verbatim_sources/Codex_Paper_Editing_Rules_APA7_v1.md) | Times New Roman 五号 10.5 pt / 1.5 倍行距 / 段前段后 0 pt、默认页序与硬分页、一二级 Word 样式 `Heading 1`/`Heading 2`、连字符/短连接号/真负号/乘号/上标负指数、可编辑 Word 公式与 `where` 行防粘连、图注表题与表格对齐/防竖切词/宽表 5 步处理、Highlights、Abbreviations、Title page、Declarations、完整 APA 7 文内与文末规则、拉丁双名斜体、4 项检索自检与视觉终检 |
 | **4. 个人学术写作量化母版（中英文通用）** | [个人学术写作规则-完整版.md](./verbatim_sources/个人学术写作规则-完整版.md) | 摘要一段四句式（中文 200–300 字 / 英文 150–250 词）、前言 4–5 段逐段最低字数与第 1 段 ≥6 句、历史评价段 ≥3 处并引禁流水账、科学问题半角 `1) 2) 3)`、碎段禁令（<100 字 / 80 词必合并或扩写）、方法数据集成小节与公式后 ≤25 字人话解释、结果按图一段三段式与禁解释、讨论 4–5 观点句小节每节 3±1 长段、英文去 AI 味（禁 em dash、从句 ≤15 词、连 3 长句接 ≤10 词短句、被动 ≤20%）、中文去 AI 味（禁引号、单句 ≤45 字、去翻译腔）、第九章全局标点与统计符号斜体、第十章输出前自检清单 |
 | **5. 非学术通用写作与中文 PPT 文案去 AI 味** | [去AI味写作规则.md](./verbatim_sources/去AI味写作规则.md) | 通用句长呼吸感与套话禁令、英文专项（禁 em dash、从句 ≤15 词、主动语态、非学术允许 contractions）、中文与 PPT 专项（禁中文引号、单句 ≤45 字、标题必须 ≤20 字观点句、每页正文 ≤5 行每行 ≤15 字、禁用黑话）、输出前 6 项自检 |
-| **6. 证据型审稿人逐点回复信（含连续行号、逐字引文、图表现场复现与三线表磅值）** | [evidence-rich-response-to-reviewers/SKILL.md](./verbatim_sources/evidence-rich-response-to-reviewers/SKILL.md)<br>[writing-standard.md](./verbatim_sources/evidence-rich-response-to-reviewers/references/writing-standard.md)<br>[word-production-and-qa.md](./verbatim_sources/evidence-rich-response-to-reviewers/references/word-production-and-qa.md) | 权威源冻结与哈希校验、原样保留全部审稿意见、Level A/B/C 句子与完整引文块密度下限（A: 8–15 句 + ≥5 引文块；B: 6–10 句 + ≥3 引文块；C: 3–6 句 + 1 引文块）、6 步内部结构、Word 渲染连续行号映射、修订图表本地嵌入（原则上同图 ≤3 次）、三线表硬规格（顶底 1 pt、表头下 0.75 pt、无竖线、无内部横线、白底、粗体表头）、无模板默认蓝黑 Word 样式、6 份 QA 审计表与交稿门禁 |
+| **6. 证据型审稿人逐点回复信原件档案（独立投稿信与蓝黑 Word 返修信默认转交 `bopeng-coverletter-and-response`）** | [evidence-rich-response-to-reviewers/SKILL.md](./verbatim_sources/evidence-rich-response-to-reviewers/SKILL.md)<br>[writing-standard.md](./verbatim_sources/evidence-rich-response-to-reviewers/references/writing-standard.md)<br>[word-production-and-qa.md](./verbatim_sources/evidence-rich-response-to-reviewers/references/word-production-and-qa.md) | 原件逐字留档；日常独立制作初投信、返修信与蓝黑 Word 审稿回复信请直接调用 `bopeng-coverletter-and-response`（内含行号提取回填、OOXML 构建器与双模审计，且完整兼容本档案的严格档下限：A 级 8–15 句 + ≥5 引文块、B 级 6–10 句 + ≥3 引文块、C 级 3–6 句 + 1 引文块，以及三线表 1 pt / 0.75 pt 硬规格） |
 
 ---
 
@@ -90,8 +93,8 @@ description: >-
 3. **个人学术写作硬结构与去 AI 味**（详见 `references/manuscript_structure_blueprint.md`、`个人学术写作规则-完整版.md` 与 `去AI味写作规则.md`）：
    - 全篇小标题层级、字数配比、独立 `5. Conclusions`、Discussion 少分段且长短错落不均分、以及 Nature 文末 Methods 分支以 `references/manuscript_structure_blueprint.md` 为准；交付任何学术章节前，**必须逐项过完 `个人学术写作规则-完整版.md` 第十章全部 16 条自检项**（其中讨论段数与结论节按新结构规范执行）；交付非学术/PPT 文案前，**必须过完 `去AI味写作规则.md` 第四章全部 6 条自检项**。
    - 保留原文件中的全部量化硬下限与【待你确认】标记，未经用户明示“破例”，不得私自缩水。
-4. **证据型返修信硬规范**（详见 `evidence-rich-response-to-reviewers/` 全部文件）：
-   - 审稿意见 100% 原字保留不改写、不合并、不删节；所有引文块与连续行号必须来自当前终稿纯净版的真实 Microsoft Word 渲染；无现成模板时采用 Times New Roman、审稿意见黑色加粗非斜体、`Response:` 与回复正文蓝色（10–10.5 pt）、原文引文蓝色 9 pt 斜体、三线表 1 pt / 0.75 pt 边框；交付前通过全部 QA 审计，关闭修订跟踪且修订/批注数为 0。
+4. **证据型返修信分工与原件留档**（详见 `verbatim_sources/evidence-rich-response-to-reviewers/` 全部文件）：
+   - 独立制作初投信、返修 Cover Letter 与蓝黑 Word 审稿回复信时，优先交由专职技能 `bopeng-coverletter-and-response` 执行；当用户明确要求严格归档密度时，按本档案下限执行（A 级 8–15 句 + ≥5 引文块、B 级 6–10 句 + ≥3 引文块、C 级 3–6 句 + 1 引文块），审稿意见 100% 原字保留，所有引文块与连续行号来自终稿纯净版的真实 Word 渲染，三线表保持 1 pt / 0.75 pt 边框且修订与批注数为 0。
 5. **版本输出与不覆盖原则**（详见 `paper_rules.md` §23–§24）：
    - 绝不覆盖原文件或旧版本文件夹；重大改稿统一输出至递增版本文件夹：
      ```text
